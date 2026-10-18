@@ -309,7 +309,7 @@ const projects = [
     description: "An artisanal luxury perfume e-commerce web platform featuring an AI fragrance quiz, sensory archetypes, wishlist, and bespoke catalog.",
     detailedDescription: "Odoratus is a high-end luxury e-commerce web application dedicated to artisanal extraits de parfum. It features an interactive AI Quiz to guide shoppers to their signature scent, olfactory archetype browsing, curated fragrance archives, responsive cart and wishlist state management, dark/light luxury theme options, and an executive admin panel.",
     image: "/odoratus-perfume.png",
-    github: "https://github.com/Omar-Saleh1",
+    github: "https://github.com/Omar-Saleh1/E-Commerce_Perfume",
     demo: "https://e-commerce-perfume-eight.vercel.app/",
     category: "Next.js/React",
     tags: ["Next.js", "React.js", "Tailwind CSS", "TypeScript", "AI Quiz", "E-commerce", "Framer Motion", "Responsive Design"]
