@@ -305,6 +305,26 @@ const skillsData = {
 // Project Data
 const projects = [
   {
+    title: "Odoratus – Haute Parfumerie & Luxury E-Commerce",
+    description: "An artisanal luxury perfume e-commerce web platform featuring an AI fragrance quiz, sensory archetypes, wishlist, and bespoke catalog.",
+    detailedDescription: "Odoratus is a high-end luxury e-commerce web application dedicated to artisanal extraits de parfum. It features an interactive AI Quiz to guide shoppers to their signature scent, olfactory archetype browsing, curated fragrance archives, responsive cart and wishlist state management, dark/light luxury theme options, and an executive admin panel.",
+    image: "/odoratus-perfume.png",
+    github: "https://github.com/Omar-Saleh1",
+    demo: "https://e-commerce-perfume-eight.vercel.app/",
+    category: "Next.js/React",
+    tags: ["Next.js", "React.js", "Tailwind CSS", "TypeScript", "AI Quiz", "E-commerce", "Framer Motion", "Responsive Design"]
+  },
+  {
+    title: "Al Badr Supply & Trading – Industrial Supplies & Services",
+    description: "A corporate bilingual web platform for a leading Egyptian industrial supplier in the energy, petroleum, and petrochemical sectors.",
+    detailedDescription: "A bilingual (Arabic & English) corporate web application built for Al Badr Supply & Trading. The platform presents extensive industrial supply catalogs, technical oil & gas engineering services, corporate milestones, client partnerships across Egypt, and quick communication channels including WhatsApp & quote requests.",
+    image: "/albadr-supply.png",
+    github: "https://github.com/Omar-Saleh1",
+    demo: "https://www.albadrsupplytrading.com/",
+    category: "Vite/React",
+    tags: ["React.js", "Vite", "Tailwind CSS", "TypeScript", "Bilingual (AR/EN)", "Corporate Portal", "Responsive Design"]
+  },
+  {
     title: "Vacuum Gym – Gym Management System",
     description: "A comprehensive full-stack gym management platform to streamline member registration, subscription tracking, and administrative operations.",
     detailedDescription: "A comprehensive full-stack gym management system. It features member registration, subscription status tracking, attendance logging, and financial analytics. It includes secure JWT-based authentication and authorization flows, custom RESTful API endpoints for backend data transactions, and a highly responsive admin dashboard rendering real-time metrics and member activities.",
